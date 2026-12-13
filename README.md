@@ -17,3 +17,6 @@ lab-arrays/
 │   └── flowchart_filter.png
 ├── Makefile           # Скрипт сборки
 └── README.md          # Описание проекта
+```
+
+### Блок-схема
