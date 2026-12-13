@@ -20,3 +20,5 @@ lab-arrays/
 ```
 
 ### Блок-схема
+
+https://github.com/losewaDasha/lab17-arrays/blob/main/17lab.drawio.png?raw=true
